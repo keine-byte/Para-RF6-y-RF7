@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF6</title>
+    <script src="../js/usuario.js"></script>
+    <script src="../js/gestionarusuario.js"></script>
+</head>
+
+<body>
+
+    <form action="">
+
+
+        <label for="username">Nombre Usuario:</label>
+        <input type="text" id="username"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"><br><br>
+
+        <label for="rol">Rol</label>
+
+        <select id="rol">
+
+            <option value="administrador">Administrador</option>
+            <option value="profesor">Profesor</option>
+
+        </select><br><br>
+
+    </form>
+
+
+    <button onclick="guardar()" >Guardar</button>
+
+    <button onclick="actualizar()" >Actualizar</button>
+
+    <button onclick="eliminar()" >Eliminar</button>
+
+    <button onclick="consultar()" >Consultar</button>
+
+</body>
+
+</html>
